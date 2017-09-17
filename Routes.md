@@ -10,7 +10,7 @@
   * `GET /api/user/notes/:id` - Returns a single note
   * `POST /api/user/notes` - Creates a new note
   * `PATCH /api/user/notes/:id` - Updates a note
-  * `DELETE /api/user/chirps/:id` - Deletes a note
+  * `DELETE /api/user/notes/:id` - Deletes a note
 
 ### `notebooks`
 
