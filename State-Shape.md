@@ -95,9 +95,9 @@
   errors: {
     login: ["Username and/or password cannot be blank."]
     registration: ["Password must be at least 6 characters."]
-    noteErrors: ["Note must have title."]
-    notebookErrors: ["A notebook with that name already exists."]
-    tagErrors: ["Tag name must not be blank."]
+    note: ["Note must have title."]
+    notebook: ["A notebook with that name already exists."]
+    tag: ["Tag name must not be blank."]
   }
   session {
     currentUser: {
