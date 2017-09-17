@@ -96,6 +96,8 @@
   * `FullScreenButton`
 
 ### NoteToolbox
-  * `NotebookDropdown`
-  * `TagCreator`
-  * `Toolbox`
+  * `EditNotebookDropdown`
+    * State: `notes.id.notebook`
+  * `EditTagCreator`
+  * `NoteTitle`
+  * `Quillbox`
