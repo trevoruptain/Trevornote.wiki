@@ -55,20 +55,20 @@
       * Component: `ProfileInfo`
 
 ### SideBarContainer
-    * `NoteSidebar`
+  * `NoteSidebar`
+    * `NoteSummaryItem`
+    * Route: `/#/user/note/:id`
+    * State: `notes.id`
+  * `NotebookSidebar`
+    * `Notebook`
       * `NoteSummaryItem`
       * Route: `/#/user/note/:id`
       * State: `notes.id`
-    * `NotebookSidebar`
-      * `Notebook`
-        * `NoteSummaryItem`
-        * Route: `/#/user/note/:id`
-        * State: `notes.id`
-    * `TagSidebar`
-      * `Tag`
-        * `NoteSummaryItem`
-        * Route: `/#/user/note/:id`
-        * State: `notes.id`
+  * `TagSidebar`
+    * `Tag`
+      * `NoteSummaryItem`
+      * Route: `/#/user/note/:id`
+      * State: `notes.id`
 
 ### OverlayComponents
   * `ShortcutOverlay`
