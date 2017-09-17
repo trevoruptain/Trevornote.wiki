@@ -5,6 +5,8 @@
       1: {
         id: 1
         title: "The Boy Who Cried Wolf"
+        notebook: 1
+        tagNames: ["Think of moral to story"]
         casualTime: "Just a moment ago"
         body: ['There once was a shepherd boy who was bored as he sat on the 
         hillside watching the village sheep. To amuse himself he took a great 
@@ -16,6 +18,8 @@
       2: {
         id: 2
         title: "The Fox and the Crow"
+        notebook: 2
+        tagNames: ["Foxes", "Talking animals", "Try with other animals"]
         casualTime: "Yesterday"
         body: ['There once was a big black crow sitting high up in the trees. In 
         his beak he had a nice, round cheese.', 'Along came a fox, as clever as 
@@ -27,6 +31,8 @@
       3: {
         id: 3
         title: "The Pitcher and the Crow"
+        notebook: 1
+        tagNames: ["Talking animals"]
         casualTime: "3 days ago"
         body: ['There once was a crow who was terribly thirsty. He noticed a 
         bit of water at the bottom of a tall clay pitcher. Now, his beak was 
@@ -37,6 +43,8 @@
       4: {
         id: 3
         title: "The Boys and the Frogs"
+        notebook: 1
+        tagNames: ["Talking animals", "Frogs were harmed", "Finished", "Think of moral to story"]
         casualTime: "1 month ago"
         body: ['Some boys, playing near a pond, saw a number of Frogs in the water, 
         and began to pelt them with stones. They killed several of them, when one 
@@ -47,8 +55,8 @@
     notebooks: {
       1: {
         id: 1
-        name: "Fables with animals"
-        notes: [1, 2, 3, 4]
+        name: "Fables with animals who are not foxes"
+        notes: [1, 3, 4]
       }
       2: {
         id: 2
