@@ -10,10 +10,6 @@
 * [State Shape](/trevoruptain/TREVORNOTE/wiki/State-Shape)
 * [Wireframes](/trevoruptain/TREVORNOTE/wiki/Wireframes)
 
-## Design
-* [Wireframe PDF](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.pdf)
-* [Xperience Design File](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.xd)
-
 ## Resources
 * [Quill](https://quilljs.com/)
 * [ActionCable](http://edgeguides.rubyonrails.org/action_cable_overview.html)
