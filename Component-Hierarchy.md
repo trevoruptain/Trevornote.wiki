@@ -2,11 +2,19 @@
 * `Root`
   * `MainPage`
     * `NavBar`
-      * Components:
-        * `SessionButtonContainer` + `SessionButtons`
-          * State: `session`
     * `Body`
       * `IntroText`
       * `RegistrationForm`
     * `Footer`
+  * `SessionPage`
+    * `SessionForm`
+    * `RegistrationForm`
   * `App`
+    * `NavContainer`
+      * `NavBar`
+      * `NoteSidebar`
+      * `NotebookSidebar`
+      * `TagSidebar`
+    * `NoteContainer`
+      * `NoteHeader`
+      * `NoteToolbox`
