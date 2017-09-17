@@ -1,6 +1,7 @@
 # Wireframes
 
 [Experience Design File](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.xd)
+[PDF](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.pdf)
 
 ![SplashPage](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Splash%20Page.png "SplashPage")
 ---
