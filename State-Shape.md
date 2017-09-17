@@ -1,1 +1,8 @@
-Lorem ipsum
+{
+  entities: {
+    notes: {
+    },
+    notebooks: {
+    }
+  }
+}
