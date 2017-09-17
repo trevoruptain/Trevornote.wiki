@@ -1,17 +1,4 @@
-# Component Hierarchy
-
-## Functional Component Hierarchy
-* `Root`
-  * `MainPage`
-    * `NavBar`
-      * Components:
-        * `SessionButtonContainer` + `SessionButtons`
-          * State: `session`
-    * Body
-      * IntroText
-      * RegistrationForm
-    * Footer
-  * App
+# Wireframes
 
 ![SplashPage](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Splash%20Page.png "SplashPage")
 ---
