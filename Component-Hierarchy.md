@@ -12,17 +12,17 @@
     * `IntroText`
     * `SessionFormContainer`
       * `HomeRegistrationForm`
-        * Route: `/#/signup`
+        * Route: `/#/session/signup`
         * State: `errors.registration`
   * `Footer`
 
 ## SessionPage
   * `SessionFormContainer`
     * `RegistrationForm`
-        * Route: `/#/signup`
+        * Route: `/#/session/signup`
         * State: `errors.registration`
     * `LoginForm`
-      * Route: `/#/login`
+      * Route: `/#/session/login`
       * State: `errors.login`
 
 ## App
@@ -39,63 +39,63 @@
 ### NavBar
   * `NavButtonContainer`
     * `NavButton`
-      * Route: `/#/notes/new`
+      * Route: `/#/user/notes/new`
       * State: `notes`
     * `NavButton`
-      * Route: `/#/shortcuts`
+      * Route: `/#/user/shortcuts`
       * State: `shortcuts`
     * `NavButton`
-      * Route: `/#/notes`
+      * Route: `/#/user/notes`
       * State: `notes`
     * `NavButton`
-      * Route: `/#/notebooks`
+      * Route: `/#/user/notebooks`
       * State: `notebooks`
     * `NavButton`
-      * Route: `/#/tags`
+      * Route: `/#/user/tags`
       * State: `tags`
     * `ProfileButton`
       * Component: `ProfileInfo`
 
 ### NoteSidebar
   * `NoteSummaryItem`
-    * Route: `/#/note/:id`
+    * Route: `/#/user/note/:id`
     * State: `notes.id`
 
 ### NotebookSidebar
   * `Notebook`
     * `NoteSummary`
-    * Route: `/#/note/:id`
+    * Route: `/#/user/note/:id`
     * State: `notes.id`
 ### TagSidebar
   * `Tag`
     * `NoteSummary`
-    * Route: `/#/note/:id`
+    * Route: `/#/user/note/:id`
     * State: `notes.id`
 
 ### OverlayComponents
   * `ShortcutOverlay`
     * `ShortcutLink`
-      * Route: `/#/type/:id`
+      * Route: `/#/user/type/:id`
   * `NotebookOverlay`
     * `NotebookFilter`
     * `NotebookListItem`
-      * Route: `/#/notebooks/:id`
+      * Route: `/#/user/notebooks/:id`
       * State: `notebooks.id`
   * `TagOverlay`
     * `TagFilter`
     * `TagItem`
-      * Route: `/#/tags/:id`
+      * Route: `/#/user/tags/:id`
       * State: `tags.id`
   * `CreateNotebookContainer`
     * `CreateNotebookForm`
-      * Route: `/#/notebooks/new`
+      * Route: `/#/user/notebooks/new`
   * `CreateTagContainer`
     * `CreateTagForm`
-    * Route: `/#/tags/new`
+    * Route: `/#/user/tags/new`
 
 ### NoteHeader
   * `AddShortcut`
-    * Route: `/#/shortcuts/new`
+    * Route: `/#/user/shortcuts/new`
   * `NoteInfoContainer`
     * `NoteInfo`
   * `FullScreenButton`
@@ -103,19 +103,19 @@
 ### NoteToolbox
   * `EditNotebookDropdown`
     * State: `notes.id.notebook` `notebooks.id.notes` (new) `notebooks.id.notes` (old)
-    * Routes: `/#/notes/id/update` `/#/notebooks/id/update` `/#/notebooks/id/update`
+    * Routes: `/#/user/notes/id/update` `/#/user/notebooks/id/update` `/#/user/notebooks/id/update`
   * `EditTagCreator`
     * State: `tags.id.notes` `notes.id.tagNames`
-    * Routes: `/#/tags/id/update` `/#/notes/id/update`
+    * Routes: `/#/user/tags/id/update` `/#/user/notes/id/update`
   * `Quillbox`
     * State: `notes.id.body`
-    * Route: `/#/notes/id/update`
+    * Route: `/#/user/notes/id/update`
       * `NoteTitle`
       * State: `notes.id.title`
-      * Route: `/#/notes/id/update`
+      * Route: `/#/user/notes/id/update`
   * `QuillboxDefault` (no text editing tools)
     * State: `notes.id.body`
-    * Route: `/#/notes/id/update`
+    * Route: `/#/user/notes/id/update`
       * `NoteTitle`
       * State: `notes.id.title`
-      * Route: `/#/notes/id/update`
+      * Route: `/#/user/notes/id/update`
