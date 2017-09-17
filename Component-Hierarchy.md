@@ -53,7 +53,7 @@
     * `NavButton`
       * Route: `/#/tags`
       * State: `tags`
-    * `NavButton`
+    * `ProfileButton`
       * Component: `ProfileInfo`
 
 ### NoteSidebar
