@@ -7,7 +7,7 @@
 * [Component Hierarchy](/trevoruptain/TREVORNOTE/wiki/Component-Hierarchy)
 * [Routes](/trevoruptain/TREVORNOTE/wiki/Routes)
 * [API Endpoints](/trevoruptain/TREVORNOTE/wiki/API-Endpoints)
-* [State Shape](/trevoruptain/TREVORNOTE/wiki/State-Shape)
+* [Sample State Shape](/trevoruptain/TREVORNOTE/wiki/Sample-State-Shape)
 * [Wireframes](/trevoruptain/TREVORNOTE/wiki/Wireframes)
 
 ## Resources
