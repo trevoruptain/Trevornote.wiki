@@ -5,7 +5,7 @@
     * `App`
 
 ## MainPage
-  * `NavBar`
+  * `MainNav`
     * `SessionButtonsContainer + SessionButtons`
       * State: `session`
   * `Body`
