@@ -1,9 +1,12 @@
 # Component Hierarchy
 
 ## Functional Component Hierarchy
-* Root
-  * MainPage
-    * NavBar
+* `Root`
+  * `MainPage`
+    * `NavBar`
+      * Components:
+        * `SessionButtonContainer` + `SessionButtons`
+          * State: `session`
     * Body
       * IntroText
       * RegistrationForm
