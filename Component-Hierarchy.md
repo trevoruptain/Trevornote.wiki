@@ -13,17 +13,17 @@
     * `SessionFormContainer`
       * `RegistrationForm`
         * Route: `/#/signup`
-          * State: `errors.registration`
+        * State: `errors.registration`
   * `Footer`
 
 ## SessionPage
   * `SessionFormContainer`
     * `RegistrationForm`
         * Route: `/#/signup`
-          * State: `errors.registration`
+        * State: `errors.registration`
     * `LoginForm`
       * Route: `/#/login`
-        * State: `errors.login`
+      * State: `errors.login`
 
 ## App
   * `NavContainer`
