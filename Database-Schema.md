@@ -42,7 +42,7 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
-## notes_tags
+## note_tags
 
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
