@@ -1,1 +1,1 @@
-I always believe that funny is serious and serious is funny. You don't really need a distinction between them. <br />-Trevor Noah
+I've always believed that funny is serious and serious is funny. You don't really need a distinction between them. <br />-Trevor Noah
