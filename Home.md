@@ -1,5 +1,5 @@
 # Full Stack Project
-![TREVORNOTE](https://github.com/trevoruptain/TREVORNOTE/raw/master/documentation/trevornote-logo-s.png "TREVORNOTE")
+![TREVORNOTE](/trevoruptain/TREVORNOTE/raw/master/documentation/trevornote-logo-s.png "TREVORNOTE")
 
 
 ## Proposal
