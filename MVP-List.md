@@ -1,7 +1,5 @@
 _Trevornote is an Evernote clone that enables users to create rich-text notes, save them to notebooks, add tags, and bookmark them for convenient viewing. It's built using the technologies of Rails, Ruby, JavaScript, React, and Redux._
 
-## Table of Contents
-
 ### 1. User Interface:
 This project will feature a login page with the ability for new users to create accounts, login in to the website, and quickly login to a dummy account with a guest login feature. From beginning to end, the user will be presented with a simple and intuitive interface.
 
@@ -30,3 +28,6 @@ The site will be hosted on Heroku.
   * Excellent styling
   * Smooth, bug-free navigation
   * Well-thought out and appropriate seeds to demonstrate the feature
+### 6. Bonus Features
+  * Chat
+  * Reminders
