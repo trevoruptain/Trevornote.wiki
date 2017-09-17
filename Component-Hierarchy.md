@@ -37,14 +37,22 @@
 ### NavBar
   * `NavButtonContainer`
     * `NavButton`
+      * Route: `/#/shortcuts`
+      * State: `shortcuts`
     * `NavButton`
+      * Route: `/#/notes`
+      * State: `notes` `notebooks` `shortcuts` `tags`
     * `NavButton`
+      * Route: `/#/notebooks`
+      * State: `notebooks`
     * `NavButton`
+      * Route: `/#/tags`
+      * State: `tags`
 
 ### NoteSidebar
   * `NoteSummary`
-  * `NoteSummary`
-  * `NoteSummary`
+    * Route: `/#/note/:id`
+    * State: `notes.id`
 
 ### OverlayComponents
   * `ShortcutSidebar`
