@@ -110,6 +110,7 @@
     loading: false
     currentNote: 3
     currentNotebook: 1
+    dummyUser: false
   }
 }
 ```
