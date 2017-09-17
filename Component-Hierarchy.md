@@ -1,8 +1,8 @@
 # Component Hierarchy
 
 ## Functional Component Hierarchy
-# Root
-  # MainPage
+* Root
+  * MainPage
     # NavBar
     # Body
       # IntroText
