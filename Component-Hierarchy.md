@@ -29,6 +29,8 @@
   * `NavContainer`
     * `NavBar`
     * `NoteSidebar`
+    * `NotebookSidebar`
+    * `TagSidebar`
     * `OverlayContainer`
   * `NoteContainer`
     * `NoteHeader`
@@ -41,7 +43,7 @@
       * State: `shortcuts`
     * `NavButton`
       * Route: `/#/notes`
-      * State: `notes` `notebooks` `shortcuts` `tags`
+      * State: `notes`
     * `NavButton`
       * Route: `/#/notebooks`
       * State: `notebooks`
@@ -54,23 +56,35 @@
     * Route: `/#/note/:id`
     * State: `notes.id`
 
+### NotebookSidebar
+  * `Notebook`
+### TagSidebar
+
 ### OverlayComponents
-  * `ShortcutSidebar`
+  * `ShortcutOverlay`
     * `ShortcutLink`
-  * `NotebookSidebar`
+      * Route: `/#/type/:id`
+  * `NotebookOverlay`
     * `NotebookFilter`
-    * `Notebook`
-  * `TagSidebar`
+    * `NotebookListItem`
+      * Route: `/#/notebooks/:id`
+      * State: `notebooks.id`
+  * `TagOverlay`
     * `TagFilter`
-    * `TagLetterIndex`
-  * `CreateNotebookOverlay`
+    * `TagItem`
+      * Route: `/#/tags/:id`
+      * State: `tags.id`
+  * `CreateNotebookContainer`
     * `CreateNotebookForm`
-  * `CreateTagOverlay`
+      * Route: `/#/notebooks`
+  * `CreateTagContainer`
     * `CreateTagForm`
+    * Route: `/#/tags`
 
 ### NoteHeader
   * `AddShortcut`
   * `NoteInfo`
+  * `FullScreenButton`
 
 ### NoteToolbox
   * `NotebookDropdown`
