@@ -58,7 +58,14 @@
 
 ### NotebookSidebar
   * `Notebook`
+    * `Note Summary`
+    * Route: `/#/note/:id`
+    * State: `notes.id`
 ### TagSidebar
+  * `Tag`
+    * `Note Summary`
+    * Route: `/#/note/:id`
+    * State: `notes.id`
 
 ### OverlayComponents
   * `ShortcutOverlay`
@@ -76,14 +83,16 @@
       * State: `tags.id`
   * `CreateNotebookContainer`
     * `CreateNotebookForm`
-      * Route: `/#/notebooks`
+      * Route: `/#/notebooks/new`
   * `CreateTagContainer`
     * `CreateTagForm`
-    * Route: `/#/tags`
+    * Route: `/#/tags/new`
 
 ### NoteHeader
   * `AddShortcut`
-  * `NoteInfo`
+    * Route: `/#/shortcuts/new`
+  * `NoteInfoContainer`
+    * `NoteInfo`
   * `FullScreenButton`
 
 ### NoteToolbox
