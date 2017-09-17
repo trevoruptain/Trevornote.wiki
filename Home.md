@@ -6,7 +6,7 @@
 * [MVPs](/trevoruptain/TREVORNOTE/wiki/MVP-List)
 * [Component Hierarchy](/trevoruptain/TREVORNOTE/wiki/Component-Hierarchy)
 * [Routes](/trevoruptain/TREVORNOTE/wiki/Routes)
-* [API Endpoints](/trevoruptain/TREVORNOTE/wiki/API-Endpoints)
+* [Database Schema](/trevoruptain/TREVORNOTE/wiki/Database-Schema)
 * [Sample State Shape](/trevoruptain/TREVORNOTE/wiki/Sample-State-Shape)
 * [Wireframes](/trevoruptain/TREVORNOTE/wiki/Wireframes)
 
