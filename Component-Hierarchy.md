@@ -108,3 +108,4 @@
   * `Quillbox`
     * State: `notes.id.body`
     * Route: `/#/notes/id/update`
+  * `QuillboxDefault`
