@@ -108,7 +108,8 @@
   }
   ui {
     loading: false
-    currentNotebook: 2
+    currentNote: 3
+    currentNotebook: 1
   }
 }
 ```
