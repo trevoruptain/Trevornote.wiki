@@ -79,10 +79,10 @@
         * Route: `/#/user/type/:id`
   * `NotebookOverlay`
     * `NotebookListItemContainer`
-    * `NotebookFilter`
-    * `NotebookListItem`
-      * Route: `/#/user/notebooks/:id`
-      * State: `notebooks.id`
+      * `NotebookFilter`
+      * `NotebookListItem`
+        * Route: `/#/user/notebooks/:id`
+        * State: `notebooks.id`
   * `TagOverlay`
     * `TagItemContainer`
       * `TagFilter`
