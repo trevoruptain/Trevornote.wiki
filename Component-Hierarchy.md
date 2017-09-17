@@ -58,12 +58,12 @@
 
 ### NotebookSidebar
   * `Notebook`
-    * `Note Summary`
+    * `NoteSummary`
     * Route: `/#/note/:id`
     * State: `notes.id`
 ### TagSidebar
   * `Tag`
-    * `Note Summary`
+    * `NoteSummary`
     * Route: `/#/note/:id`
     * State: `notes.id`
 
