@@ -102,10 +102,10 @@
   * `EditTagCreator`
     * State: `tags.id.notes` `notes.id.tagNames`
     * Routes: `/#/tags/id/update` `/#/notes/id/update`
-  * `NoteTitle`
-    * State: `notes.id.title`
-    * Route: `/#/notes/id/update`
   * `Quillbox`
     * State: `notes.id.body`
     * Route: `/#/notes/id/update`
+      * `NoteTitle`
+      * State: `notes.id.title`
+      * Route: `/#/notes/id/update`
   * `QuillboxDefault`
