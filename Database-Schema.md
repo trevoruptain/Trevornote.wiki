@@ -42,6 +42,13 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
+## notes_tags
+
+| column name     | data type     | details                        |
+| --------------- |:-------------:| -------------------------------|
+| note_id         | integer       | not null, indexed, foreign_key |
+| tag_id          | string        | not null, indexed, foreign key | 
+
 ## note_shortcuts
 
 | column name     | data type     | details                        |
@@ -61,10 +68,3 @@
 | notebook_id     | string        | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
-
-## notes_tags
-
-| column name     | data type     | details                        |
-| --------------- |:-------------:| -------------------------------|
-| note_id         | integer       | not null, indexed, foreign_key |
-| tag_id          | string        | not null, indexed, foreign key | 
