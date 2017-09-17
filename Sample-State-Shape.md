@@ -106,12 +106,13 @@
     note: ["Note must have title."]
     notebook: ["A notebook with that name already exists."]
     tag: ["Tag name must not be blank."]
+    shortcut: ["Shortcut must be assigned to a single object."]
   }
   session {
     currentUser: {
       id: 874
-      name: "Aesop"
       email: "fableking@gmail.com"
+      friendlyName: "fableking"
     }
   }
   ui {
