@@ -1,25 +1,77 @@
 ```{
   entities: {
     notes: {
-      1: {}
-      2: {}
-      3: {}
-      4: {}
+      1: {
+        id: 1
+        title: "The Boy Who Cried Wolf"
+        casualTime: "Just a moment ago"
+        body: ['There once was a shepherd boy who was bored as he sat on the hillside watching the village sheep. To amuse himself he took a great breath and sang out, "Wolf! Wolf! The Wolf is chasing the sheep!', 'The villagers came running up the hill to help the boy drive the wolf away. But when they arrived at the top of the hill, they found no wolf. The boy laughed at the sight of their angry faces.']
+      }
+      2: {
+        id: 2
+        title: "The Fox and the Crow" 
+        casualTime: "Yesterday"
+        body: ['There once was a big black crow sitting high up in the trees. In his beak he had a nice, round cheese.', 'Along came a fox, as clever as they come, "Mmmm," he thought. "I'd like to have a bite of that cheese. It will be easy to get some...."', '"Oh crow," called fox, "if your voice is half as beautiful as those fine feathers I see, it would please my ears to hear you sing a little melody!"']
+      }
+      3: {
+        id: 3
+        title: "The Pitcher and the Crow"
+        casualTime: "3 days ago"
+        body: ['There once was a crow who was terribly thirsty. He noticed a bit of water at the bottom of a tall clay pitcher. Now, his beak was too wide and the pitcher too thin to poke his thirsty tongue down in. "What shall I do?" thought the crow. "I'll think and think! I must get myself a drink!"']
+      }
+      4: {
+      id: 3
+      title: "The Boys and the Frogs"
+      casualTime: "3 days ago"
+      body: ['Some boys, playing near a pond, saw a number of Frogs in the water, and began to pelt them with stones. They killed several of them, when one of the Frogs, lifting his head out of the water, cried out: "Pray stop, my boys; what is sport to you is death to us."']
+      }
     }
     notebooks: {
-      1: {}
-      2: {}
-      3: {}
+      1: {
+        id: 1
+        name: "Fables with animals"
+        notes: [1, 2, 3, 4]
+      }
+      2: {
+        id: 2
+        name: "Stories about foxes specifically"
+        notes: [2]
+      }
+      3: {
+        id: 3
+        name: "Stories about boxes specifically"
+        notes: []
+      }
     }
     shortcuts: {
-      1: {}
-      2: {}
+      notes: [1, 3]
+      notebooks: [2]
     }
     tags: {
-      1: {}
-      2: {}
-      3: {}
-      4: {}
+      1: {
+        name: "Foxes"
+        notes: [2]
+      }
+      2: {
+        name: "Talking animals"
+        notes: [2, 3, 4]
+      }
+      3: {
+        name: "Frogs were harmed"
+        notes: [4]
+      }
+      4: {
+        name: "Finished"
+        notes: [4]
+      }
+      5: {
+        name: "Think of moral to story"
+        notes: [1, 4]
+      }
+      6: {
+        name: "Try with other animals"
+        notes: [2]
+      }
     }
   },
   errors: {
@@ -32,8 +84,8 @@
   session {
     currentUser: {
       id: 874
-      name: "Trevor Brazile"
-      username: "rodeo-king"
+      name: "Aesop"
+      email: "fableking@gmail.com"
     }
   }
   ui {
