@@ -74,18 +74,21 @@
 
 ### OverlayComponents
   * `ShortcutOverlay`
-    * `ShortcutLink`
-      * Route: `/#/user/type/:id`
+    * `ShortcutLinkContainer`
+      * `ShortcutLink`
+        * Route: `/#/user/type/:id`
   * `NotebookOverlay`
+    * `NotebookListItemContainer`
     * `NotebookFilter`
     * `NotebookListItem`
       * Route: `/#/user/notebooks/:id`
       * State: `notebooks.id`
   * `TagOverlay`
-    * `TagFilter`
-    * `TagItem`
-      * Route: `/#/user/tags/:id`
-      * State: `tags.id`
+    * `TagItemContainer`
+      * `TagFilter`
+      * `TagItem`
+        * Route: `/#/user/tags/:id`
+        * State: `tags.id`
   * `CreateNotebookContainer`
     * `CreateNotebookForm`
       * Route: `/#/user/notebooks/new`
