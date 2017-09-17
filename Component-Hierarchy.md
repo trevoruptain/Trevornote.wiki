@@ -11,7 +11,7 @@
   * `Body`
     * `IntroText`
     * `SessionFormContainer`
-      * `RegistrationForm`
+      * `HomeRegistrationForm`
         * Route: `/#/signup`
         * State: `errors.registration`
   * `Footer`
