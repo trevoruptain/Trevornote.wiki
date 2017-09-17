@@ -10,8 +10,8 @@
 * [State Shape](/documentation/state_shape.md)
 
 ## Design
-* [Wireframe PDF](/documentation/trevornote.pdf)
-* [Xperience Design File](/documentation/trevornote.xd)
+* [Wireframe PDF](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.pdf)
+* [Xperience Design File](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.xd)
 * [TREVORNOTE Proposal](/documentation/proposal.pdf)
 
 ## Resources
