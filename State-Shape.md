@@ -97,7 +97,7 @@
     registration: ["Password must be at least 6 characters."]
     noteErrors: ["Note must have title."]
     notebookErrors: ["A notebook with that name already exists."]
-    tagErrors: ["Tag title must not be blank."]
+    tagErrors: ["Tag name must not be blank."]
   }
   session {
     currentUser: {
