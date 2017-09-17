@@ -39,3 +39,9 @@
   * `POST /api/user/tags` - Creates a new tag
   * `PATCH /api/user/tag/:id` - Updates a tag
   * `DELETE /api/user/tag/:id` - Deletes a tag
+
+## Frontend Routes
+
+  * `/login`
+  * `/signup`
+  * `/trevornote` - App page
