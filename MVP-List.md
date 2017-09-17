@@ -1,24 +1,32 @@
-Trevornote is an Evernote clone that enables users to create rich-text notes, save them to notebooks, add tags, and bookmark them for convenient viewing.
+_Trevornote is an Evernote clone that enables users to create rich-text notes, save them to notebooks, add tags, and bookmark them for convenient viewing. It's built using the technologies of Rails, Ruby, JavaScript, React, and Redux._
 
-### 1. New account creation, login, and guest/demo login
-### 2. A production README
-### 3. Hosting on Heroku
+## Table of Contents
+
+### 1. User Interface:
+This project will feature a login page with the ability for new users to create accounts, login in to the website, and quickly login to a dummy account with a guest login feature. From beginning to end, the user will be presented with a simple and intuitive interface.
+
+### 2. Documentation:
+The site will be well-documented with a production README.
+
+### 3. Hosting:
+The site will be hosted on Heroku. 
+
 ### 4. Notes
   * Users can create, view, and edit notes
-  * Adequate styling
+  * Excellent styling
   * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
+  * Well-thought out and appropriate seeds to demonstrate the feature
 ### 5. Notebooks
   * Users can create, delete, and edit notebooks, as well as add notes to notebooks
-  * Adequate styling
+  * Excellent styling
   * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
+  * Well-thought out and appropriate seeds to demonstrate the feature
 ### 6. Tags
   * Users can add and delete tags associated with any number of notes
   * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
+  * Well-thought out and appropriate seeds to demonstrate the feature
 ### 5. Rich text editing
   * Users can style and format their notes in a rich text editor
-  * Adequate styling
+  * Excellent styling
   * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
+  * Well-thought out and appropriate seeds to demonstrate the feature
