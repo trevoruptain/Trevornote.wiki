@@ -108,7 +108,9 @@
       * `NoteTitle`
       * State: `notes.id.title`
       * Route: `/#/notes/id/update`
-  * `QuillboxDefault`
+  * `QuillboxDefault` (no text editing tools)
+    * State: `notes.id.body`
+    * Route: `/#/notes/id/update`
       * `NoteTitle`
       * State: `notes.id.title`
       * Route: `/#/notes/id/update`
