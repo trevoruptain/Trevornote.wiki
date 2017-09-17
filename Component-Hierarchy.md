@@ -1,7 +1,7 @@
 # Component Hierarchy
 ![SplashPage](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Splash%20Page.png "SplashPage")
 ![Login](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Login.png "Login")
-![Signup](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Signup.png "Signup")
+![Signup](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Sign%20Up.png "Signup")
 ![Notes](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Notes.png "Notes")
 ![EditNote](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Edit%20Note.png "EditNote")
 ![CreateNote](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Create%20Note.png "CreateNote")
