@@ -3,12 +3,12 @@
 ## Functional Component Hierarchy
 * Root
   * MainPage
-    # NavBar
-    # Body
-      # IntroText
-      # RegistrationForm
-    # Footer
-  # App
+    * NavBar
+    * Body
+      * IntroText
+      * RegistrationForm
+    * Footer
+  * App
 
 ![SplashPage](/trevoruptain/TREVORNOTE/raw/master/documentation/component_hierarchy/Splash%20Page.png "SplashPage")
 ---
