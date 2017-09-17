@@ -6,14 +6,24 @@
 
 ## MainPage
   * `NavBar`
+    * `SessionButtonsContainer + SessionButtons`
+      * State: `session`
   * `Body`
     * `IntroText`
-    * `RegistrationForm`
+    * `SessionFormContainer`
+      * `RegistrationForm`
+        * Route: `/#/signup`
+          * State: `errors.registration`
   * `Footer`
 
 ## SessionPage
-  * `SessionForm`
-  * `RegistrationForm`
+  * `SessionFormContainer`
+    * `RegistrationForm`
+        * Route: `/#/signup`
+          * State: `errors.registration`
+    * `LoginForm`
+      * Route: `/#/login`
+        * State: `errors.login`
 
 ## App
   * `NavContainer`
