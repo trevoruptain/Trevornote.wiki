@@ -39,6 +39,9 @@
 ### NavBar
   * `NavButtonContainer`
     * `NavButton`
+      * Route: `/#/notes/new`
+      * State: `notes`
+    * `NavButton`
       * Route: `/#/shortcuts`
       * State: `shortcuts`
     * `NavButton`
