@@ -3,7 +3,7 @@
 
 
 ## Proposal
-* [MVPs](/mvps.md)
+* [MVPs](/trevoruptain/TREVORNOTE/wiki/MVPs)
 * [Component Hierarchy](/documentation/component_hierarchy.md)
 * [Routes](/documentation/routes.md)
 * [API Endpoints](/documentation/api_endpoints.md)
