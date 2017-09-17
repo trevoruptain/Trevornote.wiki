@@ -97,7 +97,14 @@
 
 ### NoteToolbox
   * `EditNotebookDropdown`
-    * State: `notes.id.notebook`
+    * State: `notes.id.notebook` `notebooks.id.notes` (new) `notebooks.id.notes` (old)
+    * Routes: `/#/notes/id/update` `/#/notebooks/id/update` `/#/notebooks/id/update`
   * `EditTagCreator`
+    * State: `tags.id.notes` `notes.id.tagNames`
+    * Routes: `/#/tags/id/update` `/#/notes/id/update`
   * `NoteTitle`
+    * State: `notes.id.title`
+    * Route: `/#/notes/id/update`
   * `Quillbox`
+    * State: `notes.id.body`
+    * Route: `/#/notes/id/update`
