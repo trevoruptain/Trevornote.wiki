@@ -28,9 +28,7 @@
 ## App
   * `NavContainer`
     * `NavBar`
-    * `NoteSidebar`
-    * `NotebookSidebar`
-    * `TagSidebar`
+    * `SideBarContainer`
     * `OverlayContainer`
   * `NoteContainer`
     * `NoteHeader`
@@ -55,22 +53,21 @@
       * State: `tags`
     * `ProfileButton`
       * Component: `ProfileInfo`
-
-### NoteSidebar
-  * `NoteSummaryItem`
-    * Route: `/#/user/note/:id`
-    * State: `notes.id`
-
-### NotebookSidebar
-  * `Notebook`
-    * `NoteSummaryItem`
-    * Route: `/#/user/note/:id`
-    * State: `notes.id`
-### TagSidebar
-  * `Tag`
-    * `NoteSummaryItem`
-    * Route: `/#/user/note/:id`
-    * State: `notes.id`
+### SideBarContainer
+    * `NoteSidebar`
+      * `NoteSummaryItem`
+      * Route: `/#/user/note/:id`
+      * State: `notes.id`
+    * `NotebookSidebar`
+      * `Notebook`
+        * `NoteSummaryItem`
+        * Route: `/#/user/note/:id`
+        * State: `notes.id`
+    * `TagSidebar`
+      * `Tag`
+        * `NoteSummaryItem`
+        * Route: `/#/user/note/:id`
+        * State: `notes.id`
 
 ### OverlayComponents
   * `ShortcutOverlay`
