@@ -5,6 +5,7 @@
       1: {
         id: 1
         title: "The Boy Who Cried Wolf"
+        tags: [1]
         casualTime: "Just a moment ago"
         body: ['There once was a shepherd boy who was bored as he sat on the 
         hillside watching the village sheep. To amuse himself he took a great 
@@ -15,7 +16,8 @@
       }
       2: {
         id: 2
-        title: "The Fox and the Crow" 
+        title: "The Fox and the Crow"
+        tags: [1, 2]
         casualTime: "Yesterday"
         body: ['There once was a big black crow sitting high up in the trees. In 
         his beak he had a nice, round cheese.', 'Along came a fox, as clever as 
@@ -27,6 +29,7 @@
       3: {
         id: 3
         title: "The Pitcher and the Crow"
+        tags: [1]
         casualTime: "3 days ago"
         body: ['There once was a crow who was terribly thirsty. He noticed a 
         bit of water at the bottom of a tall clay pitcher. Now, his beak was 
@@ -37,6 +40,7 @@
       4: {
         id: 3
         title: "The Boys and the Frogs"
+        tags: [1]
         casualTime: "1 month ago"
         body: ['Some boys, playing near a pond, saw a number of Frogs in the water, 
         and began to pelt them with stones. They killed several of them, when one 
@@ -48,17 +52,14 @@
       1: {
         id: 1
         name: "Fables with animals"
-        notes: [1, 2, 3, 4]
       }
       2: {
         id: 2
         name: "Stories about foxes specifically"
-        notes: [2]
       }
       3: {
         id: 3
         name: "Stories about boxes specifically"
-        notes: []
       }
     }
     shortcuts: {
