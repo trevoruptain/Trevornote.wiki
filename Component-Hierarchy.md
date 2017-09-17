@@ -1,8 +1,8 @@
 ## Functional Component Hierarchy
-* `Root`
-  * `MainPage`
-  * `SessionPage`
-  * `App`
+  * `Root`
+    * `MainPage`
+    * `SessionPage`
+    * `App`
 
 ## MainPage
   * `NavBar`
@@ -29,8 +29,42 @@
   * `NavContainer`
     * `NavBar`
     * `NoteSidebar`
-    * `NotebookSidebar`
-    * `TagSidebar`
+    * `OverlayContainer`
   * `NoteContainer`
     * `NoteHeader`
     * `NoteToolbox`
+
+### NavBar
+  * `NavButtonContainer`
+    * `NavButton`
+    * `NavButton`
+    * `NavButton`
+    * `NavButton`
+
+### NoteSidebar
+  * `NoteSummary`
+  * `NoteSummary`
+  * `NoteSummary`
+
+### OverlayComponents
+  * `ShortcutSidebar`
+    * `ShortcutLink`
+  * `NotebookSidebar`
+    * `NotebookFilter`
+    * `Notebook`
+  * `TagSidebar`
+    * `TagFilter`
+    * `TagLetterIndex`
+  * `CreateNotebookOverlay`
+    * `CreateNotebookForm`
+  * `CreateTagOverlay`
+    * `CreateTagForm`
+
+### NoteHeader
+  * `AddShortcut`
+  * `NoteInfo`
+
+### NoteToolbox
+  * `NotebookDropdown`
+  * `TagCreator`
+  * `Toolbox`
