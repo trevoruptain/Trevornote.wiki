@@ -3,7 +3,7 @@
 
 
 ## Proposal
-* [MVPs](/documentation/mvps.md)
+* [MVPs](/mvps.md)
 * [Component Hierarchy](/documentation/component_hierarchy.md)
 * [Routes](/documentation/routes.md)
 * [API Endpoints](/documentation/api_endpoints.md)
