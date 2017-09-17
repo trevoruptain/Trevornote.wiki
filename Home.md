@@ -4,10 +4,10 @@
 
 ## Proposal
 * [MVPs](/trevoruptain/TREVORNOTE/wiki/MVP-List)
-* [Component Hierarchy](/documentation/component_hierarchy.md)
-* [Routes](/documentation/routes.md)
-* [API Endpoints](/documentation/api_endpoints.md)
-* [State Shape](/documentation/state_shape.md)
+* [Component Hierarchy](/trevoruptain/TREVORNOTE/wiki/Component-Hierarchy)
+* [Routes](/trevoruptain/TREVORNOTE/wiki/Routes)
+* [API Endpoints](/trevoruptain/TREVORNOTE/wiki/API-Endpoints)
+* [State Shape](/trevoruptain/TREVORNOTE/wiki/State-Shape)
 
 ## Design
 * [Wireframe PDF](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.pdf)
