@@ -8,6 +8,7 @@
 * [Routes](/trevoruptain/TREVORNOTE/wiki/Routes)
 * [API Endpoints](/trevoruptain/TREVORNOTE/wiki/API-Endpoints)
 * [State Shape](/trevoruptain/TREVORNOTE/wiki/State-Shape)
+* [Wireframes](/trevoruptain/TREVORNOTE/wiki/Wireframes)
 
 ## Design
 * [Wireframe PDF](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote.pdf)
