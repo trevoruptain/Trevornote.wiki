@@ -111,14 +111,12 @@
     * State: `tags.id.notes` `notes.id.tagNames`
     * Routes: `/#/user/tags/id/update` `/#/user/notes/id/update`
   * `Quillbox`
-    * State: `notes.id.body`
-    * Route: `/#/user/notes/id/update`
       * `NoteTitle`
+      * `NoteBody`
       * State: `notes.id.title`
       * Route: `/#/user/notes/id/update`
   * `QuillboxDefault` (no text editing tools)
-    * State: `notes.id.body`
-    * Route: `/#/user/notes/id/update`
       * `NoteTitle`
+      * `NoteBody`
       * State: `notes.id.title`
       * Route: `/#/user/notes/id/update`
