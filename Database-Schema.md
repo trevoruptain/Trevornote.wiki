@@ -27,7 +27,7 @@
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
 | id              | integer       | not null, primary key          |
-| user_id         | string        | not null, indexed, foreign key | 
+| user_id         | integer       | not null, indexed, foreign key | 
 | name            | string        | not null, unique               |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
@@ -37,7 +37,7 @@
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
 | id              | integer       | not null, primary key          |
-| user_id         | string        | not null, indexed, foreign key | 
+| user_id         | integer       | not null, indexed, foreign key | 
 | name            | string        | not null, unique               |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
@@ -47,15 +47,15 @@
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
 | note_id         | integer       | not null, indexed, foreign_key |
-| tag_id          | string        | not null, indexed, foreign key | 
+| tag_id          | integer       | not null, indexed, foreign key | 
 
 ## note_shortcuts
 
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
 | id              | integer       | not null, primary key          |
-| user_id         | string        | not null, indexed, foreign key | 
-| note_id         | string        | not null, indexed, foreign key | 
+| user_id         | integer       | not null, indexed, foreign key | 
+| note_id         | integer       | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
@@ -64,7 +64,7 @@
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
 | id              | integer       | not null, primary key          |
-| user_id         | string        | not null, indexed, foreign key | 
-| notebook_id     | string        | not null, indexed, foreign key | 
+| user_id         | integer       | not null, indexed, foreign key | 
+| notebook_id     | integer       | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
