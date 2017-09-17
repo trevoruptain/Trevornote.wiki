@@ -52,7 +52,7 @@
       * State: `tags`
 
 ### NoteSidebar
-  * `NoteSummary`
+  * `NoteSummaryItem`
     * Route: `/#/note/:id`
     * State: `notes.id`
 
