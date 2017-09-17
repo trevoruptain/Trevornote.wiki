@@ -53,6 +53,7 @@
       * State: `tags`
     * `ProfileButton`
       * Component: `ProfileInfo`
+
 ### SideBarContainer
     * `NoteSidebar`
       * `NoteSummaryItem`
