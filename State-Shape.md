@@ -108,7 +108,7 @@
   }
   ui {
     loading: false
-    currentNotebook: "Stories about foxes specifically"
+    currentNotebook: 2
   }
 }
 ```
