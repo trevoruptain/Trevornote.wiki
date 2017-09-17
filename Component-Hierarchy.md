@@ -113,10 +113,10 @@
   * `Quillbox`
       * `NoteTitle`
       * `NoteBody`
-      * State: `notes.id.title`
+      * State: `notes.id`
       * Route: `/#/user/notes/id/update`
   * `QuillboxDefault` (no text editing tools)
       * `NoteTitle`
       * `NoteBody`
-      * State: `notes.id.title`
+      * State: `notes.id`
       * Route: `/#/user/notes/id/update`
