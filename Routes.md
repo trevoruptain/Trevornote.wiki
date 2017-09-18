@@ -44,4 +44,13 @@
 
   * `/login`
   * `/signup`
-  * `/trevornote` - App page
+  * `/notes` - View all notes
+  * `/notes/new` - Create a new note
+  * `/notes/:id` - Create and update notes
+  * `/notebooks` - Add, delete, and view all notebooks
+  * `/notebooks/new` - Create a new notebook
+  * `/notebooks/:id/notes` - View notebook and the notes it contains
+  * `/tags` - View all tags
+  * `/tags/new` - Create a new tag
+  * `/tags/name/notes` - View specific tag and its notes
+  * `/shortcuts` - View all shortcuts
