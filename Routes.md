@@ -46,7 +46,7 @@
   * `/signup`
   * `/notes` - View all notes
   * `/notes/new` - Create a new note
-  * `/notes/:id` - Create and update notes
+  * `/notes/:id` - Edit and update notes
   * `/notebooks` - Add, delete, and view all notebooks
   * `/notebooks/new` - Create a new notebook
   * `/notebooks/:id/notes` - View notebook and the notes it contains
