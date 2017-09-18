@@ -13,8 +13,3 @@
 ## Resources
 * [Quill](https://quilljs.com/)
 * [ActionCable](http://edgeguides.rubyonrails.org/action_cable_overview.html)
-
-### To run:
-`bundle install`
-
-`npm install`
