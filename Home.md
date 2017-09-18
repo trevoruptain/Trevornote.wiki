@@ -3,10 +3,10 @@
 
 
 ## Proposal
-* [MVPs](/trevoruptain/TREVORNOTE/wiki/MVP-List)
 * [Component Hierarchy](/trevoruptain/TREVORNOTE/wiki/Component-Hierarchy)
-* [Routes](/trevoruptain/TREVORNOTE/wiki/Routes)
 * [Database Schema](/trevoruptain/TREVORNOTE/wiki/Database-Schema)
+* [MVPs](/trevoruptain/TREVORNOTE/wiki/MVP-List)
+* [Routes](/trevoruptain/TREVORNOTE/wiki/Routes)
 * [Sample State Shape](/trevoruptain/TREVORNOTE/wiki/Sample-State-Shape)
 * [Wireframes](/trevoruptain/TREVORNOTE/wiki/Wireframes)
 
