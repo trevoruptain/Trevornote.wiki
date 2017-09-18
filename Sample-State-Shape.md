@@ -73,32 +73,6 @@
       notes: [1, 3]
       notebooks: [2]
     }
-    tags: {
-      1: {
-        name: "Foxes"
-        notes: [2]
-      }
-      2: {
-        name: "Talking animals"
-        notes: [2, 3, 4]
-      }
-      3: {
-        name: "Frogs were harmed"
-        notes: [4]
-      }
-      4: {
-        name: "Finished"
-        notes: [4]
-      }
-      5: {
-        name: "Think of moral to story"
-        notes: [1, 4]
-      }
-      6: {
-        name: "Try with other animals"
-        notes: [2]
-      }
-    }
   },
   errors: {
     login: ["Username and/or password cannot be blank."]
