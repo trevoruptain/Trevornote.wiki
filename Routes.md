@@ -25,12 +25,14 @@
   * `GET /api/user/note_shortcuts` - Returns all of a user's note shortcuts
   * `POST /api/user/note_shortcuts` - Creates a new note shortcut
   * `DELETE /api/user/note_shortcuts/:id` - Deletes a note shortcut
+  * `UPDATE /api/user/note_shortcuts/:id` - Updates a note shortcut
 
 ### `notebook_shortcuts`
 
   * `GET /api/user/notebook_shortcuts` - Returns all of a user's notebook shortcuts
   * `POST /api/user/notebook_shortcuts` - Creates a new notebook shortcut
   * `DELETE /api/user/notebook_shortcuts/:id` - Deletes a notebook shortcut
+  * `UPDATE /api/user/notebook_shortcuts/:id` - Updates a notebook shortcut
 
 ### `tags`
 
