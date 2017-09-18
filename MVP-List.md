@@ -6,7 +6,7 @@ This project will feature a login page with the ability for new users to create 
 ### 2. Documentation:
 The site will be well-documented with a production README.
 
-### 3. Hosting:
+### 3. Hosting
 The site will be hosted on Heroku. 
 
 ### 4. Notes
