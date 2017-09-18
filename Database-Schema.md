@@ -22,6 +22,8 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
+* `user_id` references users
+
 ## notebooks
 
 | column name     | data type     | details                        |
@@ -31,6 +33,8 @@
 | name            | string        | not null, unique               |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
+
+* `user_id` references users
 
 ## tags
 
@@ -42,12 +46,17 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
+* `user_id` references users
+
 ## notes_tags
 
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
 | note_id         | integer       | not null, indexed, foreign_key |
 | tag_id          | integer       | not null, indexed, foreign key | 
+
+* `note_id` references notes
+* `tag_id` references tags
 
 ## note_shortcuts
 
@@ -59,6 +68,9 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
+* `user_id` references users
+* `note_id` references notes
+
 ## notebook_shortcuts
 
 | column name     | data type     | details                        |
@@ -68,3 +80,6 @@
 | notebook_id     | integer       | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
+
+* `user_id` references users
+* `notebook_id` references notebooks
