@@ -52,11 +52,8 @@
 
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
-| id              | integer       | not null, primary key          |
 | note_id         | integer       | not null, indexed, foreign_key |
 | tag_id          | integer       | not null, indexed, foreign key | 
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
 
 * `note_id` references notes
 * `tag_id` references tags
