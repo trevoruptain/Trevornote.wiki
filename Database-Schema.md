@@ -65,7 +65,6 @@
 
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
-| id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key | 
 | note_id         | integer       | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       |
@@ -78,7 +77,6 @@
 
 | column name     | data type     | details                        |
 | --------------- |:-------------:| -------------------------------|
-| id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key | 
 | notebook_id     | integer       | not null, indexed, foreign key | 
 | created_at      | datetime      | not null                       |
