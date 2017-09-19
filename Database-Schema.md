@@ -18,7 +18,7 @@
 | user_id         | string        | not null, indexed, foreign key |
 | notebook_id     | string        | not null, indexed, foreign key |
 | title           | string        | not null, unique               |
-| body            | string        | not null, unique               |
+| body            | text          | not null, unique               |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
