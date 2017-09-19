@@ -1,43 +1,43 @@
 # Wireframes
 
-* [Experience Design File](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote_annotated.xd)
-* [PDF](/trevoruptain/TREVORNOTE/blob/master/documentation/trevornote_annotated.pdf)
+* [Experience Design File](./resources/trevornote_annotated.xd)
+* [PDF](./resources/trevornote_annotated.pdf)
 
 ### Splash Page
-![SplashPage](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Splash%20Page.png "SplashPage")
+![SplashPage](./resources/Splash%20Page.png "SplashPage")
 
 ### Login
-![Login](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Login.png "Login")
+![Login](./resources/Login.png "Login")
 
 ### Signup
-![Signup](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Sign%20Up.png "Signup")
+![Signup](./resources/Sign%20Up.png "Signup")
 
 ### Notes
-![Notes](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Notes.png "Notes")
+![Notes](./resources/Notes.png "Notes")
 
 ### Edit Note
-![EditNote](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Edit%20Note.png "EditNote")
+![EditNote](./resources/Edit%20Note.png "EditNote")
 
 ### Create Note
-![CreateNote](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Create%20Note.png "CreateNote")
+![CreateNote](./resources/Create%20Note.png "CreateNote")
 
 ### Shortcuts
-![Shortcuts](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Shortcuts.png "Shortcuts")
+![Shortcuts](./resources/Shortcuts.png "Shortcuts")
 
 ### Notebooks
-![Notebooks](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Notebooks.png "Notebooks")
+![Notebooks](./resources/Notebooks.png "Notebooks")
 
 ### Add Notebook
-![AddNotebook](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Add%20Notebook.png "AddNotebook")
+![AddNotebook](./resources/Add%20Notebook.png "AddNotebook")
 
 ### Notebook Detail View
-![NotebookDetailView](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Notebook%20Detail%20View.png "NotebookDetailView")
+![NotebookDetailView](./resources/Notebook%20Detail%20View.png "NotebookDetailView")
 
 ### Tags
-![Tags](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Tags.png "Tags")
+![Tags](./resources/Tags.png "Tags")
 
 ### Add Tags
-![AddTags](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Add%20Tags.png "AddTags")
+![AddTags](./resources/Add%20Tags.png "AddTags")
 
 ### Tag Detail View
-![TagDetailView](/trevoruptain/TREVORNOTE/raw/master/documentation/wireframe/Tag%20Detail%20View.png "TagDetailView")
+![TagDetailView](./resources/Tag%20Detail%20View.png "TagDetailView")
