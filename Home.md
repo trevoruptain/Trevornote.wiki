@@ -1,6 +1,7 @@
 # Full Stack Project
 ![TREVORNOTE](resources/trevornote-logo-s.png "TREVORNOTE")
 
+[View on Heroku](https://trevornote.herokuapp.com/#/)
 
 ## Proposal
 * [Component Hierarchy](/trevoruptain/TREVORNOTE/wiki/Component-Hierarchy)
